@@ -227,51 +227,50 @@ Outputs Required: List of books matching search criteria.
 
 ## Security
 
-### NFR-S1: All data transmissions must be encrypted using TLS 1.2 or higher.
-### NFR-S2: Implement role-based access control (RBAC) for different user levels.
-### NFR-S3: Store sensitive data, such as passwords and payment information, in encrypted form.
-### NFR-S4: Regularly update and patch all software dependencies to mitigate vulnerabilities.
-### NFR-S5: Conduct quarterly security audits and penetration testing.
+* NFR-S1: All data transmissions must be encrypted using TLS 1.2 or higher.
+* NFR-S2: Implement role-based access control (RBAC) for different user levels.
+* NFR-S3: Store sensitive data, such as passwords and payment information, in encrypted form.
+* NFR-S4: Regularly update and patch all software dependencies to mitigate vulnerabilities.
+* NFR-S5: Conduct quarterly security audits and penetration testing.
 
 ## Availability and Reliability
 
-### NFR-AR1: The system shall maintain 99.9% uptime, excluding scheduled maintenance.
-### NFR-AR2: Implement automatic failover mechanisms in case of server failure.
-### NFR-AR3: Use redundant systems to prevent single points of failure.
-### NFR-AR4: Monitor system performance and health in real-time.
-### NFR-AR5: Provide users with maintenance schedules at least 48 hours in advance.
+* NFR-AR1: The system shall maintain 99.9% uptime, excluding scheduled maintenance.
+* NFR-AR2: Implement automatic failover mechanisms in case of server failure.
+* NFR-AR3: Use redundant systems to prevent single points of failure.
+* NFR-AR4: Monitor system performance and health in real-time.
+* NFR-AR5: Provide users with maintenance schedules at least 48 hours in advance.
 
 ## Recoverability
 
-### NFR-R1: Perform hourly incremental backups and daily full backups of the database.
-### NFR-R2: The system shall recover from critical failures within 1 hour.
-### NFR-R3: Data loss in the event of a failure shall not exceed 15 minutes of transaction data.
-### NFR-R4: Disaster recovery drills shall be conducted semi-annually.
-### NFR-R5: Maintain standby servers in a secondary region for disaster recovery.
+* NFR-R1: Perform hourly incremental backups and daily full backups of the database.
+* NFR-R2: The system shall recover from critical failures within 1 hour.
+* NFR-R3: Data loss in the event of a failure shall not exceed 15 minutes of transaction data.
+* NFR-R4: Disaster recovery drills shall be conducted semi-annually.
+* NFR-R5: Maintain standby servers in a secondary region for disaster recovery.
 
 ## Business Continuity
 
-### NFR-BC1: Essential services must remain operational during disasters using backup systems.
-### NFR-BC2: Establish communication protocols for stakeholders during emergencies.
-### NFR-BC3: Update the business continuity plan annually or after significant changes.
-### NFR-BC4: Train staff on emergency procedures and roles.
-### NFR-BC5: Partner with third-party services that also have robust continuity plans.
+* NFR-BC1: Essential services must remain operational during disasters using backup systems.
+* NFR-BC2: Establish communication protocols for stakeholders during emergencies.
+* NFR-BC3: Update the business continuity plan annually or after significant changes.
+* NFR-BC4: Train staff on emergency procedures and roles.NFR-BC5: Partner with third-party services that also have robust continuity plans.
 
 ## Cost Management
 
-### NFR-CM1: Monthly operational costs shall not exceed $15,000.
-### NFR-CM2: Utilize Azure's cost management tools to monitor and optimize expenses.
-### NFR-CM3: Implement auto-scaling rules to optimize resource usage during low traffic.
-### NFR-CM4: Regularly review and adjust resource allocations based on usage patterns.
-### NFR-CM5: Set up alerts for unusual spending to detect potential issues early.
+* NFR-CM1: Monthly operational costs shall not exceed $15,000.
+* NFR-CM2: Utilize Azure's cost management tools to monitor and optimize expenses.
+* NFR-CM3: Implement auto-scaling rules to optimize resource usage during low traffic.
+* NFR-CM4: Regularly review and adjust resource allocations based on usage patterns.
+* NFR-CM5: Set up alerts for unusual spending to detect potential issues early.
 
 ## System Maintenance and Support
 
-### NFR-MS1: Implement automated monitoring to detect and alert on system issues.
-### NFR-MS2: Provide a support system for users to report bugs and request assistance.
-### NFR-MS3: Schedule regular maintenance windows during off-peak hours.
-### NFR-MS4: Document all maintenance activities and system changes.
-### NFR-MS5: Ensure support staff is available 24/7 to handle critical incidents.
+* NFR-MS1: Implement automated monitoring to detect and alert on system issues.
+* NFR-MS2: Provide a support system for users to report bugs and request assistance.
+* NFR-MS3: Schedule regular maintenance windows during off-peak hours.
+* NFR-MS4: Document all maintenance activities and system changes.
+* NFR-MS5: Ensure support staff is available 24/7 to handle critical incidents.
 
 # Software Modelling
 
